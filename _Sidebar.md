@@ -1,3 +1,0 @@
-* UNO
-* DOS
-* TRES
